@@ -17,3 +17,15 @@ jupyter lab   (ouvrir notebooks/analyse_croissance.ipynb)
 
 ## Licence
 Code : MIT — Données : CC-BY 4.0
+## Statistical Analysis Summary (Part D)
+
+Growth rate parameters ($r$) estimated from logistic curve fitting were compared between **37°C** and **30°C** across bacterial strains using independent two-sample $t$-tests.
+
+### Key Results
+- **Strain 1:** mean $r$ at 37°C vs. 30°C, $t = <t_val>$, $p = <p_val>$
+- **Strain 2:** mean $r$ at 37°C vs. 30°C, $t = <t_val>$, $p = <p_val>$
+- **Strain 3:** mean $r$ at 37°C vs. 30°C, $t = <t_val>$, $p = <p_val>$
+
+### Figures and Outputs
+- Growth curve fits and statistical comparisons: `notebooks/analyse_croissance.ipynb`
+- Interactive visualization: `results/croissance_interactive.html`
